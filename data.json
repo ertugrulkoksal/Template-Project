@@ -1,0 +1,125 @@
+{
+  "ankara": {
+    "isim": "Ankara",
+    "plaka": 6,
+    "resimler": [
+      "ankara1.jpg",
+      "ankara2.jpg"
+    ],
+    "video": "https://www.youtube.com/embed/f_hR21y2b4s",
+    "sorular": [
+      {
+        "soru": "Türkiye Cumhuriyeti'nin kurucusu Mustafa Kemal Atatürk'ün anıt mezarı olan Anıtkabir hangi tepede yer almaktadır?",
+        "secenekler": [
+          "Anıttepe",
+          "Çankaya Tepesi",
+          "Hıdırlık Tepesi",
+          "Tınaztepe"
+        ],
+        "cevap": "Anıttepe"
+      },
+      {
+        "soru": "Ankara'nın en bilinen simgelerinden olan ve şehrin birçok yerinden görülebilen kule hangisidir?",
+        "secenekler": [
+          "Saat Kulesi",
+          "Atakule",
+          "Galata Kulesi",
+          "Kız Kulesi"
+        ],
+        "cevap": "Atakule"
+      },
+      {
+        "soru": "Ankara'da bulunan ve Türkiye'nin en büyük müzelerinden biri olan müze aşağıdakilerden hangisidir?",
+        "secenekler": [
+          "Topkapı Sarayı Müzesi",
+          "Ayasofya Tarih Müzesi",
+          "Anadolu Medeniyetleri Müzesi",
+          "Zeugma Mozaik Müzesi"
+        ],
+        "cevap": "Anadolu Medeniyetleri Müzesi"
+      }
+    ]
+  },
+  "istanbul": {
+    "isim": "İstanbul",
+    "plaka": 34,
+    "resimler": [
+      "istanbul1.jpg",
+      "istanbul2.jpg"
+    ],
+    "video": "https://www.youtube.com/embed/aT9r_6239_s",
+    "sorular": [
+      {
+        "soru": "Asya ve Avrupa kıtalarını birbirine bağlayan ve İstanbul'un simgesi olan köprünün adı nedir?",
+        "secenekler": [
+          "Fatih Sultan Mehmet Köprüsü",
+          "Yavuz Sultan Selim Köprüsü",
+          "15 Temmuz Şehitler Köprüsü",
+          "Osmangazi Köprüsü"
+        ],
+        "cevap": "15 Temmuz Şehitler Köprüsü"
+      },
+      {
+        "soru": "Tarihi Yarımada'da bulunan, dünyanın en eski ve en büyük kapalı çarşılarından biri olan yer neresidir?",
+        "secenekler": [
+          "Mısır Çarşısı",
+          "Kapalıçarşı",
+          "Arasta Çarşısı",
+          "Sahaflar Çarşısı"
+        ],
+        "cevap": "Kapalıçarşı"
+      },
+      {
+        "soru": "İstanbul Boğazı'nın ortasında, hakkında birçok efsane anlatılan tarihi yapı hangisidir?",
+        "secenekler": [
+          "Galata Kulesi",
+          "Rumeli Hisarı",
+          "Anadolu Hisarı",
+          "Kız Kulesi"
+        ],
+        "cevap": "Kız Kulesi"
+      }
+    ]
+  },
+    "izmir": {
+    "isim": "İzmir",
+    "plaka": 35,
+    "resimler": [
+      "izmir1.jpg",
+      "izmir2.jpg"
+    ],
+    "video": "https://www.youtube.com/embed/k_y-N1tXmmU",
+    "sorular": [
+      {
+        "soru": "İzmir'in Konak Meydanı'nda bulunan ve şehrin sembolü haline gelmiş olan yapı hangisidir?",
+        "secenekler": [
+          "Atakule",
+          "Saat Kulesi",
+          "Galata Kulesi",
+          "Tarihi Asansör"
+        ],
+        "cevap": "Saat Kulesi"
+      },
+      {
+        "soru": "İzmir'e özgü, genellikle kahvaltılarda tüketilen mayalı ve kat kat hamur işi nedir?",
+        "secenekler": [
+          "Simit",
+          "Gevrek",
+          "Boyoz",
+          "Kumru"
+        ],
+        "cevap": "Boyoz"
+      },
+      {
+        "soru": "Antik dünyanın yedi harikasından biri olan Artemis Tapınağı'na ev sahipliği yapmış antik kent neresidir?",
+        "secenekler": [
+          "Efes Antik Kenti",
+          "Bergama Antik Kenti",
+          "Sardes Antik Kenti",
+          "Milet Antik Kenti"
+        ],
+        "cevap": "Efes Antik Kenti"
+      }
+    ]
+  }
+}

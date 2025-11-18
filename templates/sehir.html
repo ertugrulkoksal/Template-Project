@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ sehir_data.isim }} | Türkiye'yi Keşfet</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <header>
+        <h1>{{ sehir_data.isim }}</h1>
+        <a href="/" class="back-to-map">Ana Sayfaya Dön</a>
+    </header>
+
+    <main>
+        <div class="sehir-detay-grid">
+            <!-- Sol Sütun: Medya -->
+            <div class="medya-sutunu">
+                <section id="gallery">
+                    <h2>Tanıtım Görselleri</h2>
+                    <div class="slider">
+                        {% for resim in sehir_data.resimler %}
+                        <img src="{{ url_for('static', filename='images/' + resim) }}" alt="{{ sehir_data.isim }} tanıtım görseli">
+                        {% endfor %}
+                    </div>
+                </section>
+
+                <section id="video">
+                    <h2>Tanıtım Videosu</h2>
+                    <div class="video-wrapper">
+                        <iframe src="{{ sehir_data.video }}" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                    </div>
+                </section>
+            </div>
+
+            <!-- Sağ Sütun: Quiz -->
+            <div class="quiz-sutunu">
+                <section id="quiz">
+                    <div class="quiz-header">
+                        <h2>Bilgini Sına!</h2>
+                        <p id="quiz-progress"></p>
+                    </div>
+                    <form id="quiz-form" action="{{ url_for('puanla', sehir_adi=sehir_adi) }}" method="post">
+                        <div id="quiz-questions-container">
+                            {% for soru in sehir_data.sorular %}
+                            {% set outer_loop_index = loop.index %}
+                            <div class="soru" data-question-index="{{ loop.index0 }}">
+                                <p>{{ outer_loop_index }}. {{ soru.soru }}</p>
+                                <div class="secenekler">
+                                    {% for secenek in soru.secenekler %}
+                                    <label>
+                                        <input type="radio" name="soru{{ outer_loop_index }}" value="{{ secenek }}" required>
+                                        <span>{{ secenek }}</span>
+                                    </label>
+                                    {% endfor %}
+                                </div>
+                            </div>
+                            {% endfor %}
+                        </div>
+                        
+                        <div id="quiz-navigation">
+                            <button type="button" id="prev-btn" class="quiz-nav-btn">Önceki</button>
+                            <button type="button" id="next-btn" class="quiz-nav-btn">Sonraki</button>
+                            <button type="submit" id="submit-btn" class="quiz-nav-btn">Testi Bitir ve Onayla</button>
+                        </div>
+                    </form>
+                </section>
+            </div>
+        </div>
+    </main>
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>

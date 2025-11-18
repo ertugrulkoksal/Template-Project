@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Türkiye Şehirlerini Keşfet</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <header>
+        <h1>Türkiye'yi Keşfet</h1>
+        <p>Geliştirme aşamasında test etmek için bir şehir seçin.</p>
+        <p>(Normalde bu sayfaya QR kod okutularak gelinir.)</p>
+    </header>
+
+    <main>
+        <div class="sehir-listesi-container">
+            <h2>Örnek Şehirler</h2>
+            <ul class="sehir-listesi">
+                {% for sehir_key, sehir_data in sehirler.items() %}
+                <li>
+                    <a href="{{ url_for('sehir', sehir_adi=sehir_key) }}">
+                        <span class="plaka">{{ sehir_data.plaka }}</span>
+                        <span class="isim">{{ sehir_data.isim }}</span>
+                    </a>
+                </li>
+                {% endfor %}
+            </ul>
+            <p class="aciklama">
+                Bu liste, sisteme eklenmiş ve test edilebilir durumdaki şehirleri göstermektedir.
+                Yeni şehirler eklemek için <code>data.json</code> dosyasını düzenleyebilirsiniz.
+            </p>
+        </div>
+    </main>
+</body>
+</html>

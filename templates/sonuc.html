@@ -1,0 +1,21 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>{{ sehir_isim }} Sonucu</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <meta http-equiv="refresh" content="7;url={{ url_for('index') }}">
+</head>
+<body>
+    <div class='sonuc-mesaji'>
+        <h1>Quiz Sonucu</h1>
+        <p><b>{{ sehir_isim }}</b> quizini tamamladınız!</p>
+        <p>{{ toplam_soru }} sorudan {{ dogru_cevap_sayisi }} tanesini doğru bildiniz.</p>
+        <p><strong>Kazandığınız Puan:</strong> {{ puan }}</p>
+        <p><strong>Toplam Puanınız:</strong> {{ toplam_puan }}</p>
+        <a href="{{ url_for('index') }}">Ana Sayfaya Dön</a>
+        <p><small>7 saniye içinde ana sayfaya yönlendirileceksiniz...</small></p>
+    </div>
+</body>
+</html>
